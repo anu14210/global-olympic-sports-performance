@@ -1,0 +1,14 @@
+notes_and_calculations.md
+# Calculated Fields
+
+1. Total Medals
+   SUM([Gold]) + SUM([Silver]) + SUM([Bronze])
+
+2. Avg Medals per Athlete
+   SUM([Total Medals]) / SUM([Athletes Count])
+
+3. Medal Efficiency %
+   AVG([Medal Efficiency Pct])
+
+4. Investment per Medal ($M)
+   SUM([Sports Investment Musd]) / NULLIF(SUM([Total Medals]), 0)

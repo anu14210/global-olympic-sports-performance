@@ -1,0 +1,7 @@
+sport_category_efficiency.csv
+sport_category,avg_medals_per_athlete_ref
+Rowing,6.916
+Shooting,6.731
+Track,4.120
+Aquatics,5.410
+Combat,3.850

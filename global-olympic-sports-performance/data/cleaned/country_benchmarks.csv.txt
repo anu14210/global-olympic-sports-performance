@@ -1,0 +1,7 @@
+country_benchmarks.csv
+country,region,cumulative_medals_ref,host_medals_ref,avg_efficiency_pct_ref
+United States,North America,735,100,47.8
+China,Europe/Asia,696,93,46.3
+Japan,Europe/Asia,310,105,47.1
+South America,South America,120,25,49.64
+Europe/Asia,Europe/Asia,1450,210,45.98

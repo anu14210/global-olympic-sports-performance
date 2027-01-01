@@ -1,0 +1,34 @@
+clean_olympics.py
+from pathlib import Path
+import pandas as pd
+
+RAW_DIR = Path("data/raw")
+OUT_DIR = Path("data/cleaned")
+OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+def clean_medal_results(path: Path) -> pd.DataFrame:
+    df = pd.read_csv(path)
+    df.columns = [c.strip().lower().replace(" ", "_") for c in df.columns]
+    df["country"] = df["country"].astype(str).str.strip()
+    df["region"] = df["region"].astype(str).str.strip()
+    df["sport_category"] = df["sport_category"].astype(str).str.strip()
+
+    for col in ["gold", "silver", "bronze", "athletes_count", "sports_investment_musd"]:
+        if col in df.columns:
+            df[col] = pd.to_numeric(df[col], errors="coerce").fillna(0)
+
+    df = df.drop_duplicates()
+    df["total_medals"] = df["gold"] + df["silver"] + df["bronze"]
+    df["medals_per_athlete"] = (
+        df["total_medals"] / df["athletes_count"].replace(0, pd.NA)
+    ).fillna(0).round(3)
+    return df
+
+if __name__ == "__main__":
+    raw_file = RAW_DIR / "medal_results.csv"
+    if raw_file.exists():
+        cleaned = clean_medal_results(raw_file)
+        cleaned.to_csv(OUT_DIR / "medal_results_cleaned.csv", index=False)
+        print(f"Saved {len(cleaned)} rows to {OUT_DIR / 'medal_results_cleaned.csv'}")
+    else:
+        print("Put your raw CSV at data/raw/medal_results.csv first.")

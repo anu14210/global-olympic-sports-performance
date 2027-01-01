@@ -1,0 +1,12 @@
+medal_results.csv
+year,games_type,host_nation,country,region,sport,sport_category,gold,silver,bronze,total_medals,athletes_count,sports_investment_musd,medal_efficiency_pct
+2000,Summer,Australia,United States,North America,Swimming,Aquatics,39,25,33,97,22,420,48.5
+2000,Summer,Australia,China,Europe/Asia,Table Tennis,Racquet,12,7,9,28,14,260,46.2
+2000,Summer,Australia,Ethiopia,Africa,Athletics,Track,4,1,3,8,10,35,51.0
+2020,Summer,Japan,Japan,Europe/Asia,Judo,Combat,9,2,1,12,14,310,49.1
+2020,Summer,Japan,United States,North America,Athletics,Track,7,12,7,26,30,490,47.8
+2020,Summer,Japan,China,Europe/Asia,Shooting,Target,4,1,6,11,12,330,46.4
+2024,Summer,France,Brazil,South America,Gymnastics,Artistic,1,2,1,4,8,95,49.64
+2024,Summer,France,Slovakia,Europe/Asia,Canoeing,Paddling,0,0,1,1,5,28,45.98
+2026,Winter,Italy,Georgia,Europe/Asia,Figure Skating,Ice,1,0,0,1,4,22,45.98
+2026,Winter,Italy,United States,North America,Ice Hockey,Team,1,1,0,2,25,510,47.5
